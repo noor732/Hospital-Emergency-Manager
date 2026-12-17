@@ -1,0 +1,27 @@
+PROJECT 03: HOSPITAL EMERGENCY MANAGER
+Course: Data Structures and Algorithms (COSC-2201)
+
+Problem Statement
+A hospital must manage emergency patients according to medical urgency while serving normal OPD patients in their arrival order. It must also keep patient records and allow staff to find a patient quickly using a unique patient ID. Manual handling can cause delays and make records difficult to locate.
+
+Objectives
+1. Register emergency and normal OPD patients.
+2. Serve the most urgent emergency patient first.
+3. Serve normal OPD patients in first-come, first-served order.
+4. Search patient details by patient ID.
+5. Maintain a history of registrations and services.
+
+Data Structures and Reasons
+1. Array-based Priority Queue: stores emergency patients by urgency. Smaller urgency value means higher priority. Patients with equal urgency retain arrival order.
+2. Circular Queue: stores normal OPD patients and serves them in FIFO (First In, First Out) order.
+3. Hash Table with Separate Chaining: stores patient records using patient ID as the key, supporting efficient average-case search.
+4. Singly Linked List: stores registration and service history dynamically.
+
+Core Operations
+Register patient, enqueue patient, serve/dequeue patient, search patient by ID, display waiting queues, and display history.
+
+Risk and Handling
+Risk: the fixed-size queues may become full. Handling: the program checks capacity before insertion and displays a clear message instead of writing beyond the array.
+
+Expected Outcome
+A menu-driven C++ application demonstrating the required data structures in a realistic hospital workflow.

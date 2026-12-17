@@ -1,0 +1,3 @@
+Compiler: g++ -std=c++17 -Wall -Wextra -pedantic
+Return code: 0
+Compilation successful with no warnings/errors.

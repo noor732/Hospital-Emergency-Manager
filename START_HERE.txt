@@ -1,0 +1,7 @@
+START HERE
+1. Extract the ZIP file.
+2. Open the extracted Project_03_Hospital_Emergency_Manager folder in VS Code.
+3. Double-click Build_Project.bat.
+4. Confirm that it says BUILD SUCCESSFUL.
+5. Double-click Run_Project.bat.
+6. Use menu option 1 to add an emergency patient and option 2 for OPD.
